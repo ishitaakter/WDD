@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img{
+    height: 93vh;
+    width: 98.8vw;
+    
+}
+
+.text{
+    color: rgb(193, 235, 244);
+    font-size: 5rem;
+ 
+}
+.active:hover{
+    background-color: rgb(255, 255, 255);
+    border-radius: 30px;
+}
+
+.pro{
+    background-color: rgb(240, 244, 178);
+    
+}
+.pro:hover{
+    transform: scale(1.1);
+    transition: calc(1s);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.list li{
+    list-style: none;
+}
+
+.list li a{
+    text-decoration: none;
+}
